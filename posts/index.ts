@@ -7,6 +7,7 @@ import { post as llmContext } from './llm-context';
 import { post as overviewVsTrajectory } from './overview-vs-trajectory';
 import { post as aiHuman } from './ai-human';
 import { post as gitIdentityEvidence } from './git-identity-evidence';
+import { post as aiCodeEvidence } from './ai-code-evidence';
 
 export interface BlogPost {
   slug: string;
@@ -26,6 +27,7 @@ const allPosts: BlogPost[] = [
   overviewVsTrajectory,
   aiHuman,
   gitIdentityEvidence,
+  aiCodeEvidence,
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
