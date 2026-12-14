@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" role="img" aria-labelledby="evidence-loop-title evidence-loop-desc">
+  <title id="evidence-loop-title">让证据进入每一次提交</title>
+  <desc id="evidence-loop-desc">从运行、记录偏差、修正、复测到提交证据的五步闭环。</desc>
+  <rect width="1600" height="520" rx="36" fill="#fff8f1"/>
+  <text x="80" y="92" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="700" fill="#3d3028">让证据进入每一次提交</text>
+  <text x="80" y="138" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" fill="#7a6a5f">不是多写一份报告，而是让每次修改都能回答：怎么知道它现在能用？</text>
+
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <g transform="translate(80 200)">
+      <rect width="220" height="150" rx="26" fill="#fde9dc"/>
+      <circle cx="110" cy="46" r="24" fill="#e8795c"/>
+      <text x="110" y="55" font-size="24" font-weight="700" fill="#ffffff">1</text>
+      <text x="110" y="100" font-size="30" font-weight="700" fill="#3d3028">运行</text>
+      <text x="110" y="132" font-size="20" fill="#7a6a5f">得到实际结果</text>
+    </g>
+
+    <g transform="translate(370 200)">
+      <rect width="220" height="150" rx="26" fill="#e8f1df"/>
+      <circle cx="110" cy="46" r="24" fill="#6f8f5b"/>
+      <text x="110" y="55" font-size="24" font-weight="700" fill="#ffffff">2</text>
+      <text x="110" y="100" font-size="30" font-weight="700" fill="#3d3028">记录偏差</text>
+      <text x="110" y="132" font-size="20" fill="#7a6a5f">预期 ≠ 实际</text>
+    </g>
+
+    <g transform="translate(660 200)">
+      <rect width="220" height="150" rx="26" fill="#fff0c9"/>
+      <circle cx="110" cy="46" r="24" fill="#d49a2a"/>
+      <text x="110" y="55" font-size="24" font-weight="700" fill="#ffffff">3</text>
+      <text x="110" y="100" font-size="30" font-weight="700" fill="#3d3028">修正</text>
+      <text x="110" y="132" font-size="20" fill="#7a6a5f">只改一个原因</text>
+    </g>
+
+    <g transform="translate(950 200)">
+      <rect width="220" height="150" rx="26" fill="#f9e3df"/>
+      <circle cx="110" cy="46" r="24" fill="#c95f4a"/>
+      <text x="110" y="55" font-size="24" font-weight="700" fill="#ffffff">4</text>
+      <text x="110" y="100" font-size="30" font-weight="700" fill="#3d3028">复测</text>
+      <text x="110" y="132" font-size="20" fill="#7a6a5f">同一条件重跑</text>
+    </g>
+
+    <g transform="translate(1240 200)">
+      <rect width="220" height="150" rx="26" fill="#e6ecf5"/>
+      <circle cx="110" cy="46" r="24" fill="#56749a"/>
+      <text x="110" y="55" font-size="24" font-weight="700" fill="#ffffff">5</text>
+      <text x="110" y="100" font-size="30" font-weight="700" fill="#3d3028">提交证据</text>
+      <text x="110" y="132" font-size="20" fill="#7a6a5f">日志 / 照片 / 链接</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#b9a79a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M312 275h44"/>
+    <path d="M602 275h44"/>
+    <path d="M892 275h44"/>
+    <path d="M1182 275h44"/>
+  </g>
+  <g fill="#b9a79a">
+    <path d="M356 263l18 12-18 12z"/>
+    <path d="M646 263l18 12-18 12z"/>
+    <path d="M936 263l18 12-18 12z"/>
+    <path d="M1226 263l18 12-18 12z"/>
+  </g>
+
+  <rect x="80" y="404" width="1380" height="70" rx="20" fill="#ffffff" stroke="#ead9cc" stroke-width="2"/>
+  <text x="770" y="449" text-anchor="middle" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="24" fill="#5f5148">脚本检查证据链接是否存在；同伴与导师判断证据是否真的支持结论。</text>
+</svg>

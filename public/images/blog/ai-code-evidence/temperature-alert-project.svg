@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="temperature-project-title temperature-project-desc">
+  <title id="temperature-project-title">第一周项目：温度告警器</title>
+  <desc id="temperature-project-desc">温度告警器的软件与硬件两条实现路径，以及共同验收证据。</desc>
+  <rect width="1600" height="900" rx="40" fill="#fff8f1"/>
+  <text x="80" y="96" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" fill="#3d3028">第一周项目：温度告警器</text>
+  <text x="80" y="146" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26" fill="#7a6a5f">同一份验收记录，两条实现路径；规则只有一条：高于 30°C 才告警。</text>
+
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <g transform="translate(80 200)">
+      <rect width="680" height="420" rx="30" fill="#ffffff" stroke="#ead9cc" stroke-width="3"/>
+      <rect width="680" height="82" rx="30" fill="#fde9dc"/>
+      <rect y="52" width="680" height="30" fill="#fde9dc"/>
+      <text x="40" y="54" font-size="34" font-weight="700" fill="#3d3028">纯软件方向</text>
+
+      <g transform="translate(40 128)">
+        <rect width="170" height="86" rx="18" fill="#f6efe9"/>
+        <text x="85" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#5f5148">samples.csv</text>
+        <path d="M184 43h42" stroke="#b9a79a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M226 31l18 12-18 12z" fill="#b9a79a"/>
+        <rect x="258" width="170" height="86" rx="18" fill="#fde9dc"/>
+        <text x="343" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#5f5148">alert-service</text>
+        <path d="M442 43h42" stroke="#b9a79a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M484 31l18 12-18 12z" fill="#b9a79a"/>
+        <rect x="516" width="124" height="86" rx="18" fill="#f6efe9"/>
+        <text x="578" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#5f5148">alert.log</text>
+      </g>
+
+      <text x="40" y="278" font-size="24" font-weight="700" fill="#3d3028">必须留下</text>
+      <text x="40" y="318" font-size="22" fill="#5f5148">• 一条启动命令与完整终端输出</text>
+      <text x="40" y="354" font-size="22" fill="#5f5148">• 修复前、修复后的同一组输入</text>
+      <text x="40" y="390" font-size="22" fill="#5f5148">• 能复现结果的 commit 或 PR 链接</text>
+    </g>
+
+    <g transform="translate(840 200)">
+      <rect width="680" height="420" rx="30" fill="#ffffff" stroke="#ead9cc" stroke-width="3"/>
+      <rect width="680" height="82" rx="30" fill="#e8f1df"/>
+      <rect y="52" width="680" height="30" fill="#e8f1df"/>
+      <text x="40" y="54" font-size="34" font-weight="700" fill="#3d3028">硬件方向</text>
+
+      <g transform="translate(40 128)">
+        <rect width="170" height="86" rx="18" fill="#f6efe9"/>
+        <text x="85" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#5f5148">DS18B20</text>
+        <path d="M184 43h42" stroke="#b9a79a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M226 31l18 12-18 12z" fill="#b9a79a"/>
+        <rect x="258" width="150" height="86" rx="18" fill="#e8f1df"/>
+        <text x="333" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#5f5148">ESP32</text>
+        <path d="M422 43h42" stroke="#b9a79a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M464 31l18 12-18 12z" fill="#b9a79a"/>
+        <rect x="496" width="144" height="86" rx="18" fill="#f6efe9"/>
+        <text x="568" y="52" text-anchor="middle" font-size="22" font-weight="700" fill="#5f5148">LED / 蜂鸣器</text>
+      </g>
+
+      <text x="40" y="278" font-size="24" font-weight="700" fill="#3d3028">必须留下</text>
+      <text x="40" y="318" font-size="22" fill="#5f5148">• 串口注入测试与真实传感器读数</text>
+      <text x="40" y="354" font-size="22" fill="#5f5148">• 接线照片、串口日志和短录像</text>
+      <text x="40" y="390" font-size="22" fill="#5f5148">• 器材清单与一次上电复现说明</text>
+    </g>
+
+    <g transform="translate(80 670)">
+      <rect width="1440" height="150" rx="28" fill="#fff0c9"/>
+      <text x="40" y="58" font-size="30" font-weight="700" fill="#3d3028">共同验收</text>
+      <text x="40" y="104" font-size="24" fill="#5f5148">26°C 不告警</text>
+      <text x="330" y="104" font-size="24" fill="#5f5148">30°C 不告警</text>
+      <text x="620" y="104" font-size="24" fill="#5f5148">30.1°C 告警</text>
+      <text x="930" y="104" font-size="24" fill="#5f5148">非法输入不崩溃，并给出明确错误</text>
+    </g>
+  </g>
+</svg>
